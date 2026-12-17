@@ -1,345 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Olayinka Ajao</title>
-    <!-- External CSS -->
-    <link href="./css/header.css" rel="stylesheet" />
-      <link href="./css/main.css" rel="stylesheet" />
-      <link href="./css/home.css" rel="stylesheet" />
-      <link href="./css/about.css" rel="stylesheet" />
-      <link href="./css/service.css" rel="stylesheet" />
-      <link href="./css/portfolio.css" rel="stylesheet" />
-      <link href="./css/contact.css" rel="stylesheet" />
-      <link href="./css/footer.css" rel="stylesheet" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olayinka Ajao, software engineer</title>
+<meta name="description" content="Yinka Ajao is a software engineer in Kigali who builds web, mobile and machine learning projects for problems close to home. Open to graduate, junior and internship roles.">
+<meta property="og:title" content="Olayinka Ajao, software engineer">
+<meta property="og:description" content="I build for problems close to home. Web, mobile and machine learning projects.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://yinkaajao.github.io/YinkaAjao_Resume_web/img/share.png">
+<meta property="og:image:alt" content="I’m Yinka, a software engineer, next to a chess puzzle: white to move, checkmate in one">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:url" content="https://yinkaajao.github.io/YinkaAjao_Resume_web/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232f45cf'/%3E%3Cpath d='M12 10 6 16l6 6M20 10l6 6-6 6' fill='none' stroke='%23f7e463' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@800&family=Red+Hat+Text:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Symbols+2&text=%E2%99%9A%E2%99%9B%E2%99%9C%E2%99%9E%E2%99%9F&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <!-- Header Section -->
-    <header>
-        <div class="container">
-            <div class="row">
-                <!-- Logo -->
-                <div class="brand-name">
-                    <a href="#home" class="logo">Yinka</a>
-                </div>
-                <!-- Mobile Menu Icon -->
-                <div class="hamburger">
-                    <i class="fas fa-bars"></i>
-                </div>
-                <!-- Navigation Menu -->
-                <div class="navbar">
-                    <ul>
-                        <li><a href="#home" class="active">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#services">Work Experience</a></li>
-                        <li><a href="#education">Education</a></li>
-                        <li><a href="#portfolio">Portfolio</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </header>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="in">
+  <a class="name" href="#top">Olayinka&nbsp;<span>Ajao</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#about">About</a><a href="#experience">Experience</a><a href="#contact">Contact</a><a href="Olayinka-Ajao-CV.pdf">CV</a></nav>
+</div></header>
 
-    <!-- Home Section -->
-    <section class="home" id="home">
-        <div class="container">
-            <div class="row full-screen">
-                <div class="home-content">
-                    <div class="block">
-                        <h6>Hi, my name is</h6>
-                        <h1>Olayinka Ajao</h1>
-                        <h3>I build things for the web</h3>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<main id="main">
+<section class="band hero" id="top"><div class="in">
+  <div>
+    <h1>I’m Yinka, a software engineer. I build for problems close to home.</h1>
+    <p>Finding a job. Swapping textbooks. Knowing what’s safe to spend. I’ve built an app for each, from the screen you tap to the database behind it.</p>
+    <div class="btns"><a class="btn main" href="#work">See my work</a><a class="btn" href="Olayinka-Ajao-CV.pdf">Read my CV</a></div>
+  </div>
+  <div class="puzzle" hidden>
+    <div id="board" role="group" aria-label="Chess puzzle"></div>
+    <div class="under"><p id="say" role="status">White to move. Checkmate in one.</p><button id="answer" type="button">Show the answer</button></div>
+  </div>
+</div></section>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <div class="container">
-            <div class="row">
-                <div class="title">
-                    <h1>About Me</h1>
-                    <p>Know more about me</p>
-                </div>
-            </div>
-            <div class="row">
-                <div class="about-content">
-                    <div class="row">
-                        <div class="img">
-                            <img src="img/me.png" alt='me' />
-                        </div>
-                        <div class="text">
-                            <h4>I'm Olayinka David Ajao</h4>
-                            <h6>A <span>Web developer</span> and <span>front-end engineer</span> living and working in
-                                Kigali, Rwanda
-                            </h6>
-                            <p>After years of developing my skills in software engineering and web development, I’ve
-                                built a
-                                diverse range of projects, from responsive websites to custom software solutions.
-                                Alongside my
-                                technical expertise, I’ve also gained valuable experience in business management, which
-                                has
-                                sharpened my leadership and problem-solving abilities.<br>
+<section class="band days" id="days" aria-label="100 days of projects" hidden><div class="in"><p><b></b> I’m building and improving projects for 100 days. Newest: <a href="https://akazifit.onrender.com">AkaziFit</a></p><i aria-hidden="true"></i></div></section>
 
-                                <br>Beyond tech, I’m passionate about sports, both as a player and a coach. I’ve played
-                                football,
-                                basketball, volleyball, table tennis, and more, and I love using sports to foster
-                                teamwork and
-                                discipline. When I’m not on the field, you’ll find me immersed in chess, pool, checkers,
-                                and
-                                various E-games, constantly honing my strategic thinking and competitive edge.
+<section class="band" aria-label="Skills"><div class="in"><dl class="skills">
+  <div><dt>Languages</dt><dd>TypeScript, JavaScript, Python, Dart, C#, SQL</dd></div>
+  <div><dt>Web and mobile</dt><dd>React, React Native, Flutter, HTML and CSS</dd></div>
+  <div><dt>Backend and cloud</dt><dd>Node.js, Express, FastAPI, Django, PostgreSQL, Firebase, Docker, Render</dd></div>
+  <div><dt>Machine learning</dt><dd>PyTorch, TensorFlow, Hugging Face, scikit-learn</dd></div>
+</dl></div></section>
 
-                            </p>
-                            <div class="skills">
-                                <h6>Skills :</h6>
-                                <div class="skills-list">
-                                    <ul class="fa-ul">
-                                        <li><span class="fa-li"><i class="fas fa-check-square"></i></span>JavaScript
-                                        </li>
-                                        <li><span class="fa-li"><i class="fas fa-check-square"></i></span>HTML5</li>
-                                        <li><span class="fa-li"><i class="fas fa-check-square"></i></span>CSS/SCSS</li>
-                                        <li><span class="fa-li"><i class="fas fa-check-square"></i></span>Python</li>
-                                        <li><span class="fa-li"><i class="fas fa-check-square"></i></span>Git, GitHub
-                                        </li>
-                                    </ul>
-                                </div>
-                            </div>
-                            <div class="social">
-                                <a href="https://www.facebook.com/share/KejxakKbiBeXaE9u/"><i class="fab fa-facebook"></i></a>
-                                <a href="https://x.com/Clutchdrygoat?t=Gssl3j0OIlM8a1sX3_Ebjw&s=09"><i class="fab fa-twitter"></i></a>
-                                <a href="https://www.instagram.com/thatboiisus_/profilecard/?igsh=MXdzNmxkc3g0aHh3OQ=="><i class="fab fa-instagram"></i></a>
-                                <a href="https://github.com/YinkaAjao"><i class="fab fa-github"></i></a>
-                                <a href="https://www.linkedin.com/in/david-ajao-5390352b0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin"></i></a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-    </section>
+<section class="band" id="work"><div class="in">
 
-    <!-- Work Experience Section -->
-    <section class="services" id="services">
-        <div class="container">
-            <div class="row">
-                <div class="title text-center">
-                    <h1>Work Experience</h1>
-                </div>
-            </div>
-            <div class="row">
-                <div class="service-content">
-                    <div class="box">
-                        <div class="icon"><i class="fa fa-code"></i></div>
-                        <h5>Web Design (Intern)</h5>
-                        <p>Jan 2021- Dec 2021</p>
-                        <p>Developed user-friendly websites using HTML, CSS, and JavaScript. Worked with
-                            cross-functional
-                            teams to deliver responsive designs
-                        </p>
-                    </div>
-                    <div class="box">
-                        <div class="icon"><i class="fa fa-laptop"></i></div>
-                        <h5>Computer Hardware Technician (Intern)</h5>
-                        <p>June 2022- Dec 2022</p>
-                        <p>Installed, configured, and maintained computer hardware and software systems.</p>
-                    </div>
-                    <div class="box">
-                        <div class="icon"><i class="fas fa-futbol"></i></div>
-                        <h5>Football Coach</h5>
-                        <p>June 2024 - Present</p>
-                        <p>Took charge of the ALU foot ball team and helped create structure and drive.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <div class="area" id="fullstack"><h2>Full-stack</h2><div class="cards">
+    <article class="wide">
+      <a class="pic" href="https://akazifit.onrender.com"><img src="img/proof/akazifit.png" width="1920" height="1200" alt="AkaziFit: a list of jobs with match scores, next to one job's details and steps to apply"></a>
+      <div>
+        <h3>AkaziFit, a job finder</h3>
+        <p>I wanted to organise my job search, and ended up building a tool for people like me. Add your CV and it ranks current jobs, shows the skills you’re missing and tracks your applications. Shown with a sample account.</p>
+        <dl class="facts"><div><dt>kinds of work covered</dt><dd>16</dd></div><div><dt>automated tests</dt><dd>107</dd></div><div><dt>hiring systems it reads</dt><dd>4</dd></div></dl>
+        <p class="stack">React, TypeScript, Express, PostgreSQL</p>
+        <div class="links"><a class="play" href="https://akazifit.onrender.com">Try it live</a><a href="https://github.com/YinkaAjao/job-tracker">Code</a></div>
+      </div>
+    </article>
+    <article class="wide">
+      <a class="pic plain" href="img/proof/scoutconnect-database.png"><img src="img/proof/scoutconnect-database.png" width="2810" height="2363" loading="lazy" alt="Database diagram for ScoutConnect with seven linked tables"></a>
+      <div>
+        <h3>Offline-first app, API and database</h3>
+        <p>ScoutConnect, my capstone. Football pitches often have no signal, so it saves everything on the phone and syncs later.</p>
+        <dl class="facts"><div><dt>automated tests</dt><dd>170</dd></div><div><dt>backend coverage</dt><dd>86.8%</dd></div><div><dt>of 70 offline records lost</dt><dd>0</dd></div></dl>
+        <p class="stack">React Native, TypeScript, Express, PostgreSQL</p>
+        <div class="links"><a class="play" href="https://youtu.be/mNekTbwStvY">Watch demo</a><a href="https://scoutconnect.onrender.com/api/health">Live API status</a><a href="https://github.com/YinkaAjao/ScoutConnect-mobile_app">Code</a></div>
+      </div>
+    </article>
+    <article class="wide">
+      <a class="pic" href="https://github.com/YinkaAjao/Community-Event-Tracker"><img src="img/proof/events.png" width="1280" height="800" loading="lazy" alt="Events page with category filters and event cards"></a>
+      <div><h3>Community Event Tracker</h3><p>One place to find, post and manage campus events, so nobody hears about them too late. Built in a team of four. Shown with sample events.</p><p class="stack">JavaScript, Node.js, Express, MySQL</p><div class="links"><a href="https://github.com/YinkaAjao/Community-Event-Tracker">Code</a></div></div>
+    </article>
+  </div></div>
 
-    <!-- Education Section -->
-    <section id="education" class="education-section">
-        <h2>Education</h2>
-        <br>
-        <div class="education-item">
-            <img src="img/University.png" alt="African Leadership University" class="school-logo">
+  <div class="area" id="mobile"><h2>Mobile</h2><div class="cards">
+    <article class="wide">
+      <a class="pic phones" href="https://youtu.be/mNekTbwStvY"><img src="img/scoutconnect-coach.png" width="406" height="1213" loading="lazy" alt="Offline data-entry screen design"><img src="img/scoutconnect-profile.png" width="422" height="1699" loading="lazy" alt="Profile screen design"></a>
+      <div><h3>ScoutConnect app</h3><p>Drafts, offline queue and automatic sync on the phone. Screens shown are the designs; the demo shows the app running.</p><p class="stack">React Native, Expo, SQLite</p><div class="links"><a class="play" href="https://youtu.be/mNekTbwStvY">Watch demo</a><a href="https://github.com/YinkaAjao/ScoutConnect-mobile_app/tree/main/scoutconnect-frontend">Code</a></div></div>
+    </article>
+    <article>
+      <a class="pic phones" href="https://github.com/YinkaAjao/Smart_Pesa"><img src="img/smartpesa-home.png" width="780" height="1688" loading="lazy" alt="SmartPesa home screen: 424,000 francs safe to spend, after expenses, tax and savings"><img src="img/smartpesa-stats.png" width="780" height="1688" loading="lazy" alt="SmartPesa statistics screen with a spending chart and categories"></a>
+      <h3>SmartPesa</h3><p>When your income changes every month, how much can you really spend? This works it out after tax and savings. Team project, shown with sample data.</p><p class="stack">Flutter, BLoC, Firebase</p><div class="links"><a href="https://github.com/YinkaAjao/Smart_Pesa">Code</a></div>
+    </article>
+    <article>
+      <a class="pic phones" href="https://github.com/YinkaAjao/BookSwap-App"><img src="img/bookswap-browse.png" width="780" height="1688" loading="lazy" alt="BookSwap list of textbooks, each with a Swap button"><img src="img/bookswap-chat.png" width="780" height="1688" loading="lazy" alt="BookSwap chat where two students arrange to meet"></a>
+      <h3>BookSwap</h3><p>Textbooks cost a lot, and most are only needed for one semester. So students swap them and arrange it in chat. Shown with sample data.</p><p class="stack">Flutter, Riverpod, Firestore</p><div class="links"><a href="https://github.com/YinkaAjao/BookSwap-App">Code</a></div>
+    </article>
+  </div></div>
 
-            <div class="education-details">
-                <h3>African Leadership University </h3>
-                <p><strong>Degree:</strong> Bachelor of Science in Computer Science</p>
-                <p><strong>Graduation Year:</strong> 2027</p>
-                <p><strong>Relevant Coursework:</strong> Data Structures, Algorithms, Web Development, Software
-                    Engineering</p>
-            </div>
-        </div>
+  <div class="area" id="web"><h2>Web</h2><div class="cards">
+    <article class="wide">
+      <a class="pic" href="demos/currency-converter/index.html"><img src="img/proof/currency.png" width="1100" height="700" loading="lazy" alt="Currency converter turning 10,000 naira into Rwandan francs"></a>
+      <div><h3>Currency converter</h3><p>Live exchange rates, running in your browser.</p><p class="stack">JavaScript, HTML, CSS</p><div class="links"><a class="play" href="demos/currency-converter/index.html">Try it live</a><a href="https://github.com/YinkaAjao/YinkaAjao_currency-converter">Code</a></div></div>
+    </article>
+  </div></div>
 
-        <div class="education-item">
-            <img src="img/High_school.jpg" alt="Leads School" class="school-logo">
+  <div class="area" id="ai"><h2>AI and ML</h2><div class="cards">
+    <article class="third">
+      <a class="pic plain" href="img/proof/classifier-matrix.png"><img src="img/proof/classifier-matrix.png" width="649" height="547" loading="lazy" alt="Confusion matrix: 91, 74, 98 and 100 correct out of 100 in each of four classes"></a>
+      <h3>Image classifier API</h3><p>90.75% test accuracy, served in Docker.</p><p class="stack">TensorFlow, FastAPI</p><div class="links"><a class="play" href="https://youtu.be/BYcMa0hZVlk">Watch demo</a><a href="https://github.com/YinkaAjao/Tactical-Video-Analyzer">Code</a></div>
+    </article>
+    <article class="third">
+      <div class="pic plain bars" role="img" aria-label="Zindi scores: filtered retrieval 0.572, plain retrieval 0.561, keyword baseline 0.496, Gemma-2B 0.280, generation with retrieval 0.052">
+        <b>Score by approach</b>
+        <span style="--w:100%" class="top">Filtered retrieval<i>0.572</i></span><span style="--w:98%">Plain retrieval<i>0.561</i></span><span style="--w:86.7%">Keyword baseline<i>0.496</i></span><span style="--w:49%">Gemma-2B<i>0.280</i></span><span style="--w:9%">mT5 with retrieval<i>0.052</i></span>
+      </div>
+      <h3>African-language health answers</h3><p>I ran 27 experiments, and good search beat the big language models. Scored on Zindi.</p><p class="stack">PyTorch, Hugging Face</p><div class="links"><a href="https://github.com/YinkaAjao/African-Language-Health-QA-Challenge">Code and results</a></div>
+    </article>
+    <article class="third">
+      <a class="pic plain" href="img/proof/traffic-forecast.png"><img src="img/proof/traffic-forecast.png" width="1489" height="590" loading="lazy" alt="Forecast line closely following a week of actual network traffic"></a>
+      <h3>Network traffic forecasting</h3><p>Forecast against a real, unseen week in Milan.</p><p class="stack">Python, TensorFlow</p><div class="links"><a href="https://github.com/YinkaAjao/Time_Series_Forecasting">Code</a></div>
+    </article>
+  </div></div>
+</div></section>
 
-            <div class="education-details">
-                <h3>Leads School</h3>
-                <p><strong>Diploma:</strong> High School Diploma</p>
-                <p><strong>Graduation Year:</strong> 2020</p>
-                <p><strong>Relevant Activities:</strong> Science Club President</p>
-            </div>
-        </div>
-    </section>
+<section class="band sports" id="sports"><div class="in">
+  <h2>Sports tech, where it comes together</h2>
+  <p class="intro">I coach a university football team, so I build for a field I know.</p>
+  <div class="cards">
+    <article class="third">
+      <a class="pic phones one" href="https://youtu.be/mNekTbwStvY"><img src="img/scoutconnect-scout.png" width="414" height="1225" loading="lazy" alt="Scout feed screen design with sample players"></a>
+      <h3>ScoutConnect</h3><p>Field-tested at a match: 6 of 6 coaching staff would adopt it.</p><div class="links"><a class="play" href="https://youtu.be/mNekTbwStvY">Watch demo</a><a href="https://github.com/YinkaAjao/ScoutConnect-mobile_app">Code</a></div>
+    </article>
+    <article class="third">
+      <a class="pic" href="https://youtu.be/M_Ko6Gg9s9Y"><img class="crop" src="img/proof/valuation-video.jpg" width="480" height="360" loading="lazy" alt="Still from the demo video: the player value app beside Yinka on camera"></a>
+      <h3>Player valuation app</h3><p>Estimates a footballer’s market value.</p><div class="links"><a class="play" href="https://youtu.be/M_Ko6Gg9s9Y">Watch demo</a><a href="https://scoutconnect-api.onrender.com/docs">Live API</a><a href="https://github.com/YinkaAjao/linear_regression_model">Code</a></div>
+    </article>
+    <article class="third">
+      <a class="pic plain" href="img/proof/rl-comparison.png"><img src="img/proof/rl-comparison.png" loading="lazy" alt="Bar chart of best mean reward: PPO 47.3, DQN 45.75, REINFORCE 41.5, A2C 38.85"></a>
+      <h3>Scout recommendation agent</h3><p>Four algorithms compared over 40 runs.</p><div class="links"><a href="https://github.com/YinkaAjao/Olayinka_David_Ajao_rl_summative">Code</a></div>
+    </article>
+  </div>
+  <p class="note">Live apps and APIs run on free hosting and can take up to a minute to wake.</p>
+</div></section>
 
-    <!-- Portfolio Section -->
-    <section class="portfolio" id="portfolio">
-        <div class="container">
-            <!-- Section Title -->
-            <div class="row">
-                <div class="title text-center">
-                    <h1>Latest Works</h1>
-                </div>
-            </div>
-            <!-- Portfolio Filter Buttons -->
-            <div class="row">
-                <div class="filter-btn">
-                    <ul id="filterBtn">
-                        <li class="active" data-target="all">All</li>
-                        <li data-target="web">Web Design</li>
-                        <li data-target="Coaching">Coaching</li>
-                    </ul>
-                </div>
-            </div>
-            <!-- Portfolio Items -->
-            <div class="row">
-                <div class="gallery-wrapper">
-                    <div class="gallery">
-                        <!-- Web Design Project 1 -->
-                        <div class="item" data-id="web">
-                            <div class="inner">
-                                <img src="img/portfolio/web1.png" alt="Web Design Project 1" height="300" width="200"/>
-                                <div class="overlay">
-                                    <span class="fa fa-plus"></span>
-                                    <h4>Web Design</h4>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Web Design Project 2 -->
-                        <div class="item" data-id="web">
-                            <div class="inner">
-                                <img src="img/portfolio/web2.png" alt="Web Design Project 2" height="300" width="200"/>
-                                <div class="overlay">
-                                    <span class="fa fa-plus"></span>
-                                    <h4>Web Design</h4>
-                                </div>
-                            </div>
-                        </div>
-                        <!-- Coaching Project -->
-                        <div class="item" data-id="Coaching">
-                            <div class="inner">
-                                <img src="img/portfolio/coaching.jpg" alt="Coaching Project" height="300" width="200"/>
-                                <div class="overlay">
-                                    <span class="fa fa-plus"></span>
-                                    <h4>Coaching</h4>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>    
-    
-    <!-- Call-to-Action Section -->
-    <section class="message">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="message-text">
-                    <h2>My inbox is always open. Whether you have a question or just want to say hi or want to hire me,
-                        I'll
-                        try my best to get back to you!</h2>
-                </div>
-                <div class="button ">
-                    <a href='#contact'>Get In Touch</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="band about" id="about"><div class="in lead">
+  <img src="img/team.jpg" width="640" height="640" loading="lazy" alt="The ALU football team lined up on the pitch">
+  <div>
+    <h2>Away from the keyboard</h2>
+    <p>I coach the ALU football team, and I’ve played basketball, volleyball and table tennis too. When I’m not on a pitch, it’s chess, pool, checkers or a video game.</p>
+    <p>I like anything with a strategy to work out. Software is the one I get to do all day.</p>
+  </div>
+</div></section>
 
-    <!-- Contact Form Section -->
-    <section class="contact" id="contact">
-        <div class="container">
-            <form action="https://formspree.io/f/manynbpe" method="POST">
-                <div class="row">
-                    <div class="title text-center">
-                        <h1>Get In Touch</h1>
-                    </div>
-                </div>
-                <div class="row">
-                    <div class="contact-form">
-                        <div class="row">
-                            <div class="contact-text">
-                                <h2>Drop a message</h2>
-                                <p>My inbox is always open; I'll try my best to get back to you!</p>
-                            </div>
-                        </div>
-                        <div class="row space-between">
-                            <div class="col-6">
-                                <input type="text" class="form-control" name="name" placeholder="Name" required />
-                            </div>
-                            <div class="col-6">
-                                <input type="email" class="form-control" name="email" placeholder="Email" required />
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-12">
-                                <textarea class="form-control" name="message" placeholder="Your Message" required></textarea>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="button btn">
-                                <button type="submit" class="form-control">Get In Touch</button>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </form>
-        </div>
-    </section>
-    
+<section class="band" id="experience"><div class="in exp">
+  <div><h2>Experience and education</h2></div>
+  <ul class="jobs">
+    <li><b>Software intern, Boredom Collective</b><span>May to Sept 2025, Kigali</span><p>Built Python add-ons that automate Blender rendering work, used in-house. <a href="https://github.com/YinkaAjao/Boredomcollective_internship">See the code</a></p></li>
+    <li><b>Computer hardware technician, intern</b><span>Jan to Dec 2022, Lagos</span></li>
+    <li><b>Web design intern</b><span>June to Dec 2021, Lagos</span><p>Built responsive websites from Figma wireframes with HTML, CSS and JavaScript.</p></li>
+    <li><b>Head coach, ALU football team</b><span>Sept 2024 to present, Kigali</span><p>Lead more than 20 student-athletes and organised two campus tournaments.</p></li>
+    <li><b>Bachelor of Software Engineering</b><span>African Leadership University, expected 2027</span></li>
+  </ul>
+</div></section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="footer-logo">Yinka</div>
-                <!-- Social Media Links -->
-                <div class="social-link">
-                    <a href="https://www.facebook.com/share/KejxakKbiBeXaE9u/"><i class="fab fa-facebook"></i></a>
-                    <a href="https://x.com/Clutchdrygoat?t=Gssl3j0OIlM8a1sX3_Ebjw&s=09"><i class="fab fa-twitter"></i></a>
-                    <a href="https://www.instagram.com/thatboiisus_/profilecard/?igsh=MXdzNmxkc3g0aHh3OQ=="><i class="fab fa-instagram"></i></a>
-                    <a href="https://github.com/YinkaAjao"><i class="fab fa-github"></i></a>
-                    <a href="https://www.linkedin.com/in/david-ajao-5390352b0?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"><i class="fab fa-linkedin"></i></a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Copyright Section -->
-    <section class="copyright">
-        <div class="container">
-            <p>© <span id="year"></span> | Olayinka Ajao. | davidajao619@gmail.com.</p>
-        </div>
-    </section>
-
-    <!-- Lightbox for Portfolio Items -->
-    <div class="lightbox hide">
-        <img src="" alt="portfolio" />
-        <div class="close-lightbox">
-            <i class="fa fa-times"></i>
-        </div>
-    </div>
-
-    <!-- External JavaScript -->
-    <script src="scripts.js"></script>
+<section class="band contact" id="contact"><div class="in lead">
+  <div>
+    <h2>Got a problem worth building for?</h2>
+    <p>I’m open to graduate, junior and internship roles in full-stack, backend, web, mobile or machine learning, in Rwanda or remote.</p>
+    <div class="links"><a href="mailto:davidajao619@gmail.com">davidajao619@gmail.com</a><a href="https://www.linkedin.com/in/david-ajao-5390352b0">LinkedIn</a><a href="https://github.com/YinkaAjao">GitHub</a><a href="Olayinka-Ajao-CV.pdf">CV (PDF)</a></div>
+  </div>
+  <form action="https://formspree.io/f/manynbpe" method="POST">
+    <label for="name">Name<input id="name" name="name" autocomplete="name" required></label>
+    <label for="email">Email<input id="email" type="email" name="email" autocomplete="email" required></label>
+    <label for="message">Message<textarea id="message" name="message" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Send message</button>
+  </form>
+</div></section>
+</main>
+<footer><div class="in">Olayinka David Ajao, Kigali, Rwanda</div></footer>
+<script src="site.js"></script>
 </body>
-
 </html>
