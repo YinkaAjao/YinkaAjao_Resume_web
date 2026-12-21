@@ -68,9 +68,10 @@
   document.querySelector('.puzzle').hidden = false;
 }
 
-// 100 days of projects, from 14 December 2026.
+// 100 days of projects, from Monday 14 December 2026. Sundays are rest days, so they don't count.
 {
-  const now = new Date(), day = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(2026, 11, 14)) / 864e5) + 1, strip = document.querySelector('#days');
+  const now = new Date(), since = Math.round((new Date(now.getFullYear(), now.getMonth(), now.getDate()) - new Date(2026, 11, 14)) / 864e5);
+  const day = since + 1 - Math.floor((since + 1) / 7), strip = document.querySelector('#days');
   if (day >= 1 && day <= 100) {
     strip.querySelector('b').textContent = `Day ${day} of 100`;
     strip.querySelector('i').style.setProperty('--done', `${day}%`);
